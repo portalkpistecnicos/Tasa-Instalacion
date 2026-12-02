@@ -1,4 +1,4 @@
-﻿{"meta": 80.7, "actualizado": "2026-12-01", "registros": [
+﻿{"meta": 80.7, "actualizado": "2026-12-02", "registros": [
     {
         "Fecha":  "2026-08-24",
         "Agencia":  "SAN ANTONIO",
@@ -3521,8 +3521,44 @@
     {
         "Fecha":  "2026-12-01",
         "Agencia":  "SAN ANTONIO",
+        "Numerador":  "332",
+        "Emision":  "446",
+        "Cancelada":  "60",
+        "Denominador":  "392",
+        "Tasa":  "84.69"
+    },
+    {
+        "Fecha":  "2026-12-01",
+        "Agencia":  "TOTAL",
+        "Numerador":  "2388",
+        "Emision":  "3561",
+        "Cancelada":  "362",
+        "Denominador":  "2750",
+        "Tasa":  "86.84"
+    },
+    {
+        "Fecha":  "2026-12-01",
+        "Agencia":  "VALPARAISO",
+        "Numerador":  "784",
+        "Emision":  "1239",
+        "Cancelada":  "111",
+        "Denominador":  "895",
+        "Tasa":  "87.60"
+    },
+    {
+        "Fecha":  "2026-12-01",
+        "Agencia":  "VINA DEL MAR",
+        "Numerador":  "1272",
+        "Emision":  "1876",
+        "Cancelada":  "191",
+        "Denominador":  "1463",
+        "Tasa":  "86.94"
+    },
+    {
+        "Fecha":  "2026-12-02",
+        "Agencia":  "SAN ANTONIO",
         "Numerador":  332,
-        "Emision":  446,
+        "Emision":  465,
         "Cancelada":  60,
         "Denominador":  392,
         "Tasa":  "84.69",
@@ -3530,35 +3566,35 @@
         "TasaOperativa":  "74.44"
     },
     {
-        "Fecha":  "2026-12-01",
+        "Fecha":  "2026-12-02",
         "Agencia":  "TOTAL",
         "Numerador":  2388,
-        "Emision":  3561,
-        "Cancelada":  362,
-        "Denominador":  2750,
-        "Tasa":  "86.84",
+        "Emision":  3754,
+        "Cancelada":  373,
+        "Denominador":  2761,
+        "Tasa":  "86.49",
         "CanceladasBAF":  684,
         "TasaOperativa":  "77.73"
     },
     {
-        "Fecha":  "2026-12-01",
+        "Fecha":  "2026-12-02",
         "Agencia":  "VALPARAISO",
         "Numerador":  784,
-        "Emision":  1239,
-        "Cancelada":  111,
-        "Denominador":  895,
-        "Tasa":  "87.60",
+        "Emision":  1318,
+        "Cancelada":  116,
+        "Denominador":  900,
+        "Tasa":  "87.11",
         "CanceladasBAF":  225,
         "TasaOperativa":  "77.70"
     },
     {
-        "Fecha":  "2026-12-01",
+        "Fecha":  "2026-12-02",
         "Agencia":  "VINA DEL MAR",
         "Numerador":  1272,
-        "Emision":  1876,
-        "Cancelada":  191,
-        "Denominador":  1463,
-        "Tasa":  "86.94",
+        "Emision":  1971,
+        "Cancelada":  197,
+        "Denominador":  1469,
+        "Tasa":  "86.59",
         "CanceladasBAF":  345,
         "TasaOperativa":  "78.66"
     }
