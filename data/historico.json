@@ -1,4 +1,4 @@
-﻿{"meta": 80.7, "actualizado": "2026-12-03", "registros": [
+﻿{"meta": 80.7, "actualizado": "2026-12-04", "registros": [
     {
         "Fecha":  "2026-08-24",
         "Agencia":  "SAN ANTONIO",
@@ -3593,6 +3593,42 @@
     {
         "Fecha":  "2026-12-03",
         "Agencia":  "SAN ANTONIO",
+        "Numerador":  "24",
+        "Emision":  "23",
+        "Cancelada":  "",
+        "Denominador":  "24",
+        "Tasa":  "100.00"
+    },
+    {
+        "Fecha":  "2026-12-03",
+        "Agencia":  "TOTAL",
+        "Numerador":  "198",
+        "Emision":  "375",
+        "Cancelada":  "31",
+        "Denominador":  "229",
+        "Tasa":  "86.46"
+    },
+    {
+        "Fecha":  "2026-12-03",
+        "Agencia":  "VALPARAISO",
+        "Numerador":  "73",
+        "Emision":  "203",
+        "Cancelada":  "16",
+        "Denominador":  "89",
+        "Tasa":  "82.02"
+    },
+    {
+        "Fecha":  "2026-12-03",
+        "Agencia":  "VINA DEL MAR",
+        "Numerador":  "101",
+        "Emision":  "149",
+        "Cancelada":  "15",
+        "Denominador":  "116",
+        "Tasa":  "87.07"
+    },
+    {
+        "Fecha":  "2026-12-04",
+        "Agencia":  "SAN ANTONIO",
         "Numerador":  24,
         "Emision":  23,
         "Cancelada":  null,
@@ -3602,7 +3638,7 @@
         "TasaOperativa":  "82.76"
     },
     {
-        "Fecha":  "2026-12-03",
+        "Fecha":  "2026-12-04",
         "Agencia":  "TOTAL",
         "Numerador":  198,
         "Emision":  375,
@@ -3613,7 +3649,7 @@
         "TasaOperativa":  "76.74"
     },
     {
-        "Fecha":  "2026-12-03",
+        "Fecha":  "2026-12-04",
         "Agencia":  "VALPARAISO",
         "Numerador":  73,
         "Emision":  203,
@@ -3624,7 +3660,7 @@
         "TasaOperativa":  "74.49"
     },
     {
-        "Fecha":  "2026-12-03",
+        "Fecha":  "2026-12-04",
         "Agencia":  "VINA DEL MAR",
         "Numerador":  101,
         "Emision":  149,
